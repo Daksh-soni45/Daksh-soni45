@@ -2,17 +2,9 @@
   <img src="./assets/banner.svg" alt="Daksh Soni — Competitive Programmer & Web Developer" width="100%" />
 </p>
 
----
-
-### `$ cat about.md`
-
-```yaml
-name      : Daksh Soni (@Daksh-soni45)
-focus     : Competitive Programming & Web Development
-core      : [C++, JavaScript, React, MongoDB]
-building  : Full-stack web apps while sharpening DSA & problem solving
-fun_fact  : Still searching for an O(1) way to center a div.
-```
+<p align="center">
+  <img src="./assets/about.svg" alt="About Daksh Soni" width="100%" />
+</p>
 
 ---
 
@@ -40,17 +32,7 @@ fun_fact  : Still searching for an O(1) way to center a div.
 
 ### `$ ./cp --profiles`
 
-<p>
-  <a href="https://codeforces.com/profile/Daksh_soni45">
-    <img src="https://img.shields.io/badge/Codeforces-Daksh__soni45-161b22?style=for-the-badge&labelColor=0d1117&logo=codeforces&logoColor=58a6ff" alt="Codeforces — Daksh_soni45" />
-  </a>
-  <a href="https://leetcode.com/u/Daksh_soni_45/">
-    <img src="https://img.shields.io/badge/LeetCode-Daksh__soni__45-161b22?style=for-the-badge&labelColor=0d1117&logo=leetcode&logoColor=ffa116" alt="LeetCode — Daksh_soni_45" />
-  </a>
-  <a href="https://www.codechef.com/users/daksh_soni_69">
-    <img src="https://img.shields.io/badge/CodeChef-daksh__soni__69-161b22?style=for-the-badge&labelColor=0d1117&logo=codechef&logoColor=c9a27b" alt="CodeChef — daksh_soni_69" />
-  </a>
-</p>
+<p><a href="https://codeforces.com/profile/Daksh_soni45"><img src="https://img.shields.io/badge/Codeforces-Daksh__soni45-161b22?style=for-the-badge&labelColor=0d1117&logo=codeforces&logoColor=58a6ff" alt="Codeforces — Daksh_soni45" /></a>&nbsp;<a href="https://leetcode.com/u/Daksh_soni_45/"><img src="https://img.shields.io/badge/LeetCode-Daksh__soni__45-161b22?style=for-the-badge&labelColor=0d1117&logo=leetcode&logoColor=ffa116" alt="LeetCode — Daksh_soni_45" /></a>&nbsp;<a href="https://www.codechef.com/users/daksh_soni_69"><img src="https://img.shields.io/badge/CodeChef-daksh__soni__69-161b22?style=for-the-badge&labelColor=0d1117&logo=codechef&logoColor=c9a27b" alt="CodeChef — daksh_soni_69" /></a></p>
 
 ---
 

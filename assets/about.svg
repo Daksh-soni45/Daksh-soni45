@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="212" viewBox="0 0 960 212" role="img" aria-label="About Daksh Soni">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#0f1724" />
+      <stop offset="100%" stop-color="#0b1018" />
+    </linearGradient>
+
+    <radialGradient id="aboutGlowBlue" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aboutGlowGreen" cx="92%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="aboutClip">
+      <rect x="0.5" y="0.5" width="959" height="211" rx="12" />
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#aboutClip)">
+    <rect x="0" y="0" width="960" height="212" fill="url(#aboutBg)" />
+    <rect x="0" y="0" width="960" height="212" fill="url(#aboutGlowBlue)" />
+    <rect x="0" y="0" width="960" height="212" fill="url(#aboutGlowGreen)" />
+
+    <!-- Header bar -->
+    <rect x="0" y="0" width="960" height="36" fill="#161b22" />
+    <line x1="0" y1="36" x2="960" y2="36" stroke="#30363d" stroke-width="1" />
+
+    <text x="24" y="23" fill="#3fb950" font-size="13" font-weight="600" class="mono">❯</text>
+    <text x="42" y="23" fill="#8b949e" font-size="13" class="mono">cat</text>
+    <text x="74" y="23" fill="#e6edf3" font-size="13" font-weight="600" class="mono">about.md</text>
+    <text x="936" y="22" text-anchor="end" fill="#6e7681" font-size="12" class="mono">yaml</text>
+
+    <!-- YAML rows with aligned fixed x columns -->
+    <g font-size="14.5" class="mono">
+      <!-- Row 1 -->
+      <text x="28" y="70" fill="#7ee787">name</text>
+      <text x="132" y="70" fill="#8b949e">:</text>
+      <text x="156" y="70" fill="#a5d6ff">Daksh Soni (@Daksh-soni45)</text>
+
+      <!-- Row 2 -->
+      <text x="28" y="100" fill="#7ee787">focus</text>
+      <text x="132" y="100" fill="#8b949e">:</text>
+      <text x="156" y="100" fill="#a5d6ff">Competitive Programming &amp; Web Development</text>
+
+      <!-- Row 3 -->
+      <text x="28" y="130" fill="#7ee787">core</text>
+      <text x="132" y="130" fill="#8b949e">:</text>
+      <text x="156" y="130" fill="#a5d6ff">[C++, JavaScript, React, MongoDB]</text>
+
+      <!-- Row 4 -->
+      <text x="28" y="160" fill="#7ee787">building</text>
+      <text x="132" y="160" fill="#8b949e">:</text>
+      <text x="156" y="160" fill="#a5d6ff">Full-stack web apps while sharpening DSA &amp; problem solving</text>
+
+      <!-- Row 5 -->
+      <text x="28" y="190" fill="#7ee787">fun_fact</text>
+      <text x="132" y="190" fill="#8b949e">:</text>
+      <text x="156" y="190" fill="#a5d6ff">Still searching for an O(1) way to center a div.</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="211" rx="12" fill="none" stroke="#30363d" stroke-width="1" />
+</svg>
